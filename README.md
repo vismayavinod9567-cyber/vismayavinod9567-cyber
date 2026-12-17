@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Vismaya Vinod 👋
 
-<!--
-**vismayavinod9567-cyber/vismayavinod9567-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Django Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate Python Developer  interested in building practical web applications and AI-powered solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working as a Python Developer Intern at Zecser Business LLP.
+- 🌱 Learning and improving my skills in Python, Django, React and AI/LLM technologies.
+- 💻 Interested in Backend Development, REST APIs and AI Integration.
+- 🎯 Looking for opportunities to grow as a Python Developer.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, Java, JavaScript, C
+- **Backend:** Django, Django REST Framework
+- **Frontend:** HTML, CSS, Bootstrap, React
+- **Database:** MySQL, SQLite
+- **Tools:** Git, GitHub, Postman
+
+### 📌 Areas of Interest
+
+- Backend Development
+- REST API Development
+- AI & LLM Integration
+- Web Application Development
+
+### 🤝 Connect With Me
+
+- GitHub: [https://github.com/vismayavinod9567-cyber](https://github.com/vismayavinod9567-cyber)
+
